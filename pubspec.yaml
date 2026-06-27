@@ -1,0 +1,63 @@
+name: zik_app
+description: ZIK – Zdrowie Intymne Kobiet
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  url_launcher: ^6.3.0
+  smooth_page_indicator: ^1.1.0
+  pdf: ^3.11.1
+  printing: ^5.13.1
+  flutter_local_notifications: ^17.2.3
+  timezone: ^0.9.4
+  permission_handler: ^11.3.1
+  # Nawigacja i stan
+  go_router: ^13.0.0
+  provider: ^6.1.2
+  # Lokalna baza danych (dziennik)
+  sqflite: ^2.3.3+1
+  path: ^1.9.0
+  # Wykresy (historia objawów)
+  fl_chart: ^0.68.0
+  # Daty
+  table_calendar: ^3.1.2
+  # Ikony
+  flutter_svg: ^2.0.10+1
+  # Shared preferences (ustawienia)
+  shared_preferences: ^2.2.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.14.1
+  flutter_native_splash: ^2.4.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/icons/
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/images/black.png"
+  min_sdk_android: 21
+
+flutter_native_splash:
+  color: "#000000"
+  image: assets/images/black.png
+  android: true
+  ios: false
+  android_12:
+    color: "#000000"
+    image: assets/images/black.png
+    icon_background_color: "#000000"
